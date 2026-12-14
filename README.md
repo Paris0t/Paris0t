@@ -2,7 +2,7 @@
 
 # Hey, I'm Nathan 👋
 
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=70A5FD&center=true&vCenter=true&width=560&lines=TS-cleared+Linux+Systems+Administrator;24-server+RHEL+%2B+RHEV%2FKVM+enclave;RHEL+%7C+Ansible+%7C+IdM+%7C+Proxmox+%7C+Python;Came+up+through+vuln+management+and+RMF;Studying+RHCSA+(EX200+v10))](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=70A5FD&center=true&vCenter=true&width=560&lines=TS-cleared+Linux+Systems+Administrator;RHEL%2C+Rocky+Linux+and+Windows+Server;RHEL+%7C+Rocky+%7C+Ansible+%7C+IdM+%7C+Proxmox+%7C+Python;Came+up+through+vuln+management+and+RMF;Studying+RHCSA+(EX200+v10))](https://git.io/typing-svg)
 
 [![GitHub followers](https://img.shields.io/github/followers/Paris0t?logo=github&style=for-the-badge&color=0891b2&labelColor=1c1917)](https://github.com/Paris0t)
 [![GitHub User's stars](https://img.shields.io/github/stars/Paris0t?style=for-the-badge&logo=github&color=0891b2&labelColor=1c1917)](https://github.com/Paris0t)
@@ -77,8 +77,9 @@
 ## 🎯 Current Focus
 
 ```text
-💼 Day job        Linux Systems Administrator — 24-server RHEL 8/9 + RHEV/KVM enclave
-🔑 Own at work    3 Red Hat IdM (FreeIPA) replicas, Ansible automation, DISA STIG hardening
+💼 Day job        Systems Administrator: Linux (RHEL, Rocky) and Windows Server, STIG hardening, Ansible
+🔑 Lately at work RHEL 7 to Rocky Linux 8 server upgrades, a GitLab migration to the new host
+🧱 Before that    24-server RHEL 8/9 + RHEV/KVM enclave, 3 Red Hat IdM (FreeIPA) replicas
 📚 Studying       RHCSA (EX200 v10) — AlmaLinux 10 lab on my own Proxmox host
 🔐 Came up through  Vuln management and RMF — ACAS/Tenable, eMASS, SCAP
 🏠 Homelab        7 guests — recursive DNS, vault, monitoring, sync, study labs
